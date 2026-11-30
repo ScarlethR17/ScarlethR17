@@ -1,5 +1,5 @@
 
-##¡Hola! Soy Andrea Velesaca 👋
+# ¡Hola! Soy Andrea Velesaca 👋
 
 
 Estudiante de Desarrollo Front-end | Diseñadora Gráfica en formación ✨             
