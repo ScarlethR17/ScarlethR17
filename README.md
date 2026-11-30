@@ -1,4 +1,4 @@
-![Banner de Andrea Velesaca](https://github.com/ScarlethR17/ScarlethR17/blob/main/Andrea%20Velesaca.png?raw=true)
+![Banner de Andrea Velesaca](https://github.com/ScarlethR17/ScarlethR17/blob/main/Andrea%20Velesaca%20Frontend%20Developer%20%26%20Graphic%20Designer.png?raw=true)
 
 # ¡Hola! Soy Andrea Velesaca 👋
 
